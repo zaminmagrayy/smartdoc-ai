@@ -1,0 +1,8 @@
+langchain
+sentence-transformers
+faiss-cpu
+huggingface-hub
+streamlit
+pypdf
+python-dotenv
+transformers
